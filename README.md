@@ -18,7 +18,6 @@ I believe in learning by building, experimenting with new technologies, and cont
 
 **Programming Languages**
 - Java
-- C
 
 **Frontend Development**
 - HTML5
